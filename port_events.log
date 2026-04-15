@@ -1,0 +1,17 @@
+[2026-04-15 19:59:52] Switch 1 connected
+[2026-04-15 20:00:50] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: UP
+[2026-04-15 20:00:50] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: DOWN  *** ALERT: Port state changed UP -> DOWN ***
+[2026-04-15 20:01:17] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: DOWN
+[2026-04-15 20:01:17] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: UP  *** ALERT: Port state changed DOWN -> UP ***
+[2026-04-15 20:25:22] Switch 1 connected
+[2026-04-15 20:27:52] Switch 1 connected
+[2026-04-15 20:31:29] Switch 1 | Port 1 (s1-eth1) | Reason: ADDED | State: DOWN
+[2026-04-15 20:31:29] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: UP  *** ALERT: Port state changed DOWN -> UP ***
+[2026-04-15 20:31:29] Switch 1 | Port 2 (s1-eth2) | Reason: ADDED | State: DOWN
+[2026-04-15 20:31:29] Switch 1 | Port 2 (s1-eth2) | Reason: MODIFIED | State: UP  *** ALERT: Port state changed DOWN -> UP ***
+[2026-04-15 20:31:29] Switch 1 | Port 3 (s1-eth3) | Reason: ADDED | State: DOWN
+[2026-04-15 20:31:29] Switch 1 | Port 3 (s1-eth3) | Reason: MODIFIED | State: UP  *** ALERT: Port state changed DOWN -> UP ***
+[2026-04-15 20:36:53] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: UP
+[2026-04-15 20:36:53] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: DOWN  *** ALERT: Port state changed UP -> DOWN ***
+[2026-04-15 20:41:44] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: DOWN
+[2026-04-15 20:41:44] Switch 1 | Port 1 (s1-eth1) | Reason: MODIFIED | State: UP  *** ALERT: Port state changed DOWN -> UP ***
